@@ -1,0 +1,567 @@
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, sans-serif;
+  line-height: 2;
+  background-color: #f9f9f9f9;
+}
+
+
+
+/* LOGOS */
+
+.logo-index,
+.logo-landing{
+  font-family:'Great Vibes', cursive;
+  font-weight: normal;
+  letter-spacing: 0;
+}
+
+
+/* INICIO */
+
+.cnt {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 50px;
+}
+
+.cnt-doble {
+  padding: 0 110px;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.grid,
+.fila,
+.fila-galeria,
+.fila-reviews {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 0;
+}
+
+.fila-galeria {
+  gap: 20px;
+}
+
+.fila-reviews {
+  gap: 20px;
+}
+
+/* COLUMNAS */
+
+.col-mitad {
+  width: calc(50% - 10px);
+}
+.col-cuarta {
+  width: calc(25% - 15px);
+}
+
+.col-tercio {
+  width: calc(33.333% - 13.4px);
+}
+
+/* TÍTULOS */
+
+.titulo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  color: #000;
+  text-align: center;
+  margin: 30px 0 50px 0;
+  letter-spacing: 1px;
+}
+
+h2{
+  font-family:'Cormorant Garamond', serif;
+  letter-spacing:2px;
+  line-height:1;
+}
+
+.galeria .titulo {
+  margin-bottom: 80px; 
+}
+.reviews .titulo {
+  margin-bottom: 70px; 
+}
+
+/* SECCIONES */
+.sec {
+  padding: 70px 0 80px 0;
+}
+
+/* HEADER */
+.header {
+  background: #000;
+  padding: 15px 0;
+}
+
+.logo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 52px;
+  color: #d4af37;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.logo i {
+  font-size: 45px;
+  transform: translateY(-6px);
+  display: inline-block;
+}
+
+.logo a {
+  color: inherit;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.logo a:hover {
+  opacity: 0.9; 
+}
+
+.menu a {
+  color: #d4af37;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 18px;
+}
+
+.menu a:hover {
+  opacity: 0.9;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 85vh;
+  overflow: hidden;
+}
+
+.video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-txt {
+  position: relative;
+  z-index: 3;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-txt h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 50px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.hero-sub {
+  font-size: 20px;
+  letter-spacing: 2px;
+  color: #fcfcfc;
+  margin-top: 5px;
+}
+
+/* SOBRE LÚMINA */
+.sobre {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.sobre p {
+  color: #666;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* DIVISOR */
+.div {
+  width: 80%;
+  max-width: 900px;
+  height: 3px;
+  background: #d4af37;
+  margin: 30px auto 50px auto;
+  border-radius: 5px;
+}
+
+/* ICONOS */
+.icono {
+  font-size: 50px;
+  color: #d4af37;
+  display: block;
+  text-align: center;
+  margin: 20px 0 0 0;
+}
+
+.icono-review {
+  font-size: 30px;
+  color: #d4af37;
+  display: block;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* TEXTO COMPACTO */
+.compacto {
+  max-width: 440px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.compacto p {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* BOTÓN */
+.btn {
+  display: inline-block;
+  color: #d4af37;
+  border: 2px solid #d4af37;
+  border-radius: 5px;
+  padding: 8px 25px;
+  text-decoration: none;
+  transition: 0.3s;
+  background: transparent;
+  margin-bottom: 15px;
+}
+
+.btn:hover {
+  background: #d4af37;
+  color: #000;
+}
+
+.fila .icono {
+  margin: 10px 0 6px 0;
+}
+
+.fila .titulo {
+  margin: 20px 0 16px 0;
+}
+
+.fila .compacto p {
+  margin-bottom: 40px;
+}
+
+/* GALERÍA */
+.galeria {
+  padding: 10px 0 100px 0;
+}
+
+.img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+/* REVIEWS */
+.reviews {
+  background: #f0f0f0e0;
+  padding: 60px 0 100px 0;
+}
+
+.review-txt {
+  color: #666;
+  font-style: italic;
+  font-size: 18px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.reviews h6 {
+  font-size: 16px;
+  color: #333;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* FOOTER */
+.footer {
+  background: #000;
+  color: #d4af37;
+  padding: 40px 0;
+}
+
+.footer-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.social {
+  text-align: center;
+}
+
+.social a {
+  text-decoration: none;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+}
+
+.social i {
+  font-size: 28px;
+  margin: 0 12px;
+  color: #d4af37;
+}
+
+
+.txt-right {
+  text-align: right;
+}
+
+
+/* INDEX / LOGIN / LANDING */
+
+/* HERO */
+.page-index .hero,
+.page-login .hero,
+.page-landing .hero{
+  height:100vh;
+  background:url("../imagenes/1.jpg") center/cover no-repeat;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* OVERLAY */
+.page-index .hero::after,
+.page-login .hero::after,
+.page-landing .hero::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.7);
+}
+
+.page-index .hero-txt,
+.page-login .hero-txt,
+.page-landing .hero-txt {
+  position: relative;
+  z-index: 3;
+}
+
+/* BOTONES */
+
+.page-index .btn-index,
+.page-login .btn-login,
+.page-landing .btn-landing{
+  border:2px solid #d4af37;
+  color:#d4af37;
+  padding:5px 5px;
+  font-family:Arial, sans-serif;
+  font-size:18px;
+  border-radius:0;
+  transition:.3s;
+  text-decoration:none;
+  border-radius: 5px;
+  cursor:pointer;
+  display:inline-block;
+  min-width:120px;
+  text-align:center;
+}
+
+.page-index .btn-index:hover,
+.page-login .btn-login:hover,
+.page-landing .btn-landing:hover{
+  background:#d4af37;
+  color:#000;
+}
+
+
+/* INDEX ESPECÍFICO */
+
+.page-index .hero-txt{
+  text-align:center;
+  color:#fff;
+}
+
+.page-index .logo-index{
+  font-size:100px;
+  color:#d4af37;
+}
+
+.page-index .subtitulo-index{
+  font-size:40px;
+  color:#fff;
+}
+
+.page-index .hero-sub{
+  font-size:20px;
+  color:#ddd;
+  margin-bottom:45px;
+}
+
+
+/* LOGIN ESPECÍFICO */
+
+.page-login .login-box{
+  position:relative;
+  z-index:3;
+  background:rgba(0,0,0,0.65);
+  padding:50px 60px;
+  border-radius:5px;
+  border:1px solid #d4af37;
+  width:420px;
+  text-align:center;
+}
+
+.page-login .logo-login{
+  font-family: 'Cormorant Garamond', serif;
+  color:#d4af37;
+  font-size:45px;
+  margin:30px 0 30px 0;
+}
+
+.page-login .subtitulo-login{
+  color:#fff;
+  margin-bottom:10px;
+}
+
+.page-login label{
+  display:block;
+  color:#fff;
+  text-align:left;
+  margin:30px 0 10px 0;
+  font-family:Arial, sans-serif;
+}
+
+.page-login input{
+  width:100%;
+  padding:10px;
+  margin:8px 0 10px 0;
+  background:rgba(255,255,255,0.1);
+  border:1px solid #d4af37;
+  border-radius: 5px;
+  color:#fff;
+  outline:none;
+  font-family:Arial, sans-serif;
+}
+
+.page-login input:focus{
+  border:1px solid #fff;
+}
+
+.page-login .error{
+  border:2px solid #8b0000;
+}
+
+.page-login .btn-login{
+  margin:50px 0 30px 0;
+}
+
+
+/* LANDING ESPECÍFICO */
+
+.page-landing .hero-txt{
+  text-align:center;
+  color:#fff;
+}
+
+.page-landing .logo-landing{
+  font-size:100px;
+  color:#d4af37;
+
+}
+
+.page-landing .subtitulo-landing{
+  font-size:40px;
+  margin-bottom:60px;
+  color:#fff;
+}
+
+.page-landing .botones-landing{
+  display:flex;
+  gap:60px;
+  justify-content:center;
+}
+
+/*  SWEETALERT */
+
+.lumina-alert{
+  background: rgb(41, 41, 41);
+  border: 4px solid #e0c360;
+  border-radius: 5px;
+  color: #fff;
+  width: 620px;
+}
+
+.lumina-alert-title{
+  font-family:'Cormorant Garamond', serif;
+  letter-spacing:2px;
+  color:#d4af37;
+  margin: 40px 0 20px 0;
+}
+
+.lumina-alert p{
+  font-family: Arial, sans-serif;
+  font-size:20px;
+  margin-top:20px;
+}
+
+.lumina-alert-btn{
+  background: transparent;
+  border:2px solid #d4af37;
+  color:#d4af37;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  border-radius:5px;
+  padding:8px 25px;
+  margin: 5px 0 40px 0;
+}
+
+.lumina-alert-btn:hover{
+  background:#d4af37;
+  color:#000;
+}
+
+.alert-content iframe{
+  width:120px;
+  height:120px;
+  margin-bottom:10px;
+}
+
+.alert-content p {
+    margin: 20px 0 40px 0;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: #fff;
+}
