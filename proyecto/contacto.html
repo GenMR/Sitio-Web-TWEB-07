@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lúmina Spa · Contacto</title>
+    <link rel="icon" href="imagenes/favicon1.png">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="cnt">
+            <div class="flex">
+                <h1 class="logo"> <a href="inicio.html">Lúmina Spa <i class="bx bx-spa"></i></a></h1>
+                <nav class="menu">
+                    <a href="inicio.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="ofertas.html">Ofertas</a>
+                    <a href="actividades.html">Actividades</a>
+                    <a href="galeria.html">Galería</a>
+                    <a href="contacto.html">Contacto</a>
+                    <a href="tour.html">Tour 360</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO CONTACTO -->
+    <section class="hero-contacto">
+        <div>
+            <h1>Contacto</h1>
+            <p>Estamos aquí para ayudarte</p>
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="sobre">
+                <p>¿Tienes preguntas, deseas reservar una experiencia o simplemente quieres saludarnos? Estamos aquí
+                    para ayudarte. Completa el formulario y te responderemos a la brevedad. También puedes suscribirte a
+                    nuestro boletín para recibir novedades y ofertas exclusivas.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIOS -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="contacto-grid">
+
+                <!-- FORMULARIO DE CONTACTO -->
+                <div class="contacto-form">
+                    <h3>Envíanos un mensaje</h3>
+                    <form id="formContacto">
+                        <div class="campo-contacto">
+                            <input type="text" id="nombreContacto" name="nombre" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="campo-contacto">
+                            <input type="email" id="emailContacto" name="email" placeholder="Correo electrónico"
+                                required>
+                        </div>
+                        <div class="campo-contacto">
+                            <input type="tel" id="telefonoContacto" name="telefono" placeholder="Teléfono">
+                        </div>
+                        <div class="campo-contacto">
+                            <textarea id="mensajeContacto" name="mensaje" rows="4" placeholder="Escribe tu mensaje..."
+                                required></textarea>
+                        </div>
+                        <button type="button" class="btn-contacto" onclick="enviarContacto()">Enviar mensaje</button>
+                    </form>
+                </div>
+
+                <!-- FORMULARIO DE SUSCRIPCIÓN -->
+                <div class="suscripcion-form">
+                    <h3>Suscríbete a nuestro boletín</h3>
+                    <p>Recibe novedades, ofertas y eventos exclusivos</p>
+                    <form id="formSuscripcion">
+                        <div class="campo-contacto">
+                            <input type="email" id="emailSuscripcion" name="email" placeholder="Tu correo electrónico"
+                                required>
+                        </div>
+                        <button type="button" class="btn-suscribir" onclick="enviarSuscripcion()">Suscribirme</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GOOGLE MAPS -->
+    <div class="mapa-fullwidth">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d251637.2993468397!2d-84.07241318538833!3d9.856870478967446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8fa0fc0b6f5c8e2b%3A0x5e6e2b8c8e5c2b8!2sCartago%2C%20Cartago%20Province%2C%20Costa%20Rica!5e0!3m2!1sen!2s!4v1699999999999!5m2!1sen!2s"
+            width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+        <p>Mapa de Ubicación</p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="cnt">
+            <div class="footer-flex">
+                <div>
+                    <p>© 2026 Lúmina Spa</p>
+                    <p>Todos los derechos reservados</p>
+                </div>
+                <div class="social">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener"><i
+                            class="bx bxl-instagram"></i></a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener"><i
+                            class="bx bxl-facebook"></i></a>
+                    <a href="https://wa.me/61485095" target="_blank" rel="noopener"><i class="bx bxl-whatsapp"></i></a>
+                </div>
+                <div class="txt-right">
+                    <p>contacto@luminaspa.com</p>
+                    <p>+506 8888-7777</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/contacto.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lúmina Spa · Ofertas</title>
+    <link rel="icon" href="imagenes/favicon1.png">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="cnt">
+            <div class="flex">
+                <h1 class="logo"> <a href="inicio.html">Lúmina Spa <i class="bx bx-spa"></i></a></h1>
+                <nav class="menu">
+                    <a href="inicio.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="ofertas.html">Ofertas</a>
+                    <a href="actividades.html">Actividades</a>
+                    <a href="galeria.html">Galería</a>
+                    <a href="contacto.html">Contacto</a>
+                    <a href="tour.html">Tour 360</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero-ofertas">
+        <div>
+            <h1>Ofertas Especiales</h1>
+            <p>Vive una experiencia única con nuestros paquetes exclusivos</p>
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="sobre">
+                <p>En Lúmina Spa creemos que el bienestar debe ser accesible para todos. Por eso, hemos diseñado
+                    paquetes especiales que combinan nuestros mejores tratamientos a precios increíbles. Descubre
+                    nuestras ofertas y elige la experiencia que más se adapte a ti.</p>
+                <br>
+                <p>¿Buscas una escapada romántica? ¿Un día completo de relajación? ¿O simplemente un momento de paz para
+                    ti mismo? Tenemos el paquete perfecto esperándote.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMBO DOBLE -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="fila">
+                <div class="col-mitad">
+                    <div class="ofertas-panel">
+                        <h3>Selecciona tu experiencia</h3>
+
+                        <div class="input-group">
+                            <label>Paquete principal</label>
+                            <select id="paquete" class="select-oferta">
+                                <option selected disabled>Seleccione un paquete:</option>
+                                <option value="premium">Experiencia Premium</option>
+                                <option value="romantica">Escapada Romántica</option>
+                                <option value="completo">Día de Spa Completo</option>
+                                <option value="express">Relajación Express</option>
+                            </select>
+                        </div>
+
+                        <div class="input-group">
+                            <label>Complemento adicional</label>
+                            <select id="complemento" class="select-oferta">
+                                <option selected disabled>Seleccione un complemento:</option>
+                                <option value="jacuzzi">Jacuzzi privado (+$40)</option>
+                                <option value="champagne">Copa de champagne (+$15)</option>
+                                <option value="toalla">Toalla conmemorativa (+$10)</option>
+                                <option value="extension">Extensión 30 min (+$25)</option>
+                                <option value="ninguno">Ninguno (+$0)</option>
+                            </select>
+                        </div>
+
+                        <button class="btn-oferta" onclick="calcularOferta()">Ver oferta</button>
+                    </div>
+                </div>
+
+                <div class="col-mitad">
+                    <div class="placeholder-oferta">
+                        <i class="bx bx-gift"></i>
+                        <p>Selecciona un paquete y complemento<br>para ver tu oferta personalizada</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LLAMADO A LA ACCIÓN -->
+    <div class="llamado-accion-ofertas">
+        <p>¿Te interesa alguna oferta?</p>
+        <a href="contacto.html" class="btn">Reserva ahora</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="cnt">
+            <div class="footer-flex">
+                <div>
+                    <p>© 2026 Lúmina Spa</p>
+                    <p>Todos los derechos reservados</p>
+                </div>
+                <div class="social">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                        <i class="bx bxl-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener">
+                        <i class="bx bxl-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/61485095" target="_blank" rel="noopener">
+                        <i class="bx bxl-whatsapp"></i>
+                    </a>
+                </div>
+                <div class="txt-right">
+                    <p>contacto@luminaspa.com</p>
+                    <p>+506 8888-7777</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/ofertas.js"></script>
+
+</body>
+
+</html>

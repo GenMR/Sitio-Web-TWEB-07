@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lúmina Spa · Actividades</title>
+    <link rel="icon" href="imagenes/favicon1.png">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="cnt">
+            <div class="flex">
+                <h1 class="logo"> <a href="inicio.html">Lúmina Spa <i class="bx bx-spa"></i></a></h1>
+                <nav class="menu">
+                    <a href="inicio.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="ofertas.html">Ofertas</a>
+                    <a href="actividades.html">Actividades</a>
+                    <a href="galeria.html">Galería</a>
+                    <a href="contacto.html">Contacto</a>
+                    <a href="tour.html">Tour 360</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO ACTIVIDADES -->
+    <section class="hero-actividades">
+        <div>
+            <h1>Actividades Lúmina</h1>
+            <p>Conecta con tu bienestar a través de experiencias únicas</p>
+        </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="sobre">
+                <p>En Lúmina Spa no solo ofrecemos tratamientos de relajación, también te invitamos a vivir experiencias
+                    que conectan tu cuerpo, mente y espíritu con la naturaleza. Desde yoga al amanecer hasta talleres de
+                    aromaterapia, cada actividad está diseñada para tu bienestar integral.</p>
+                <br>
+                <p>Explora nuestras actividades, déjate inspirar y ayúdanos a crecer compartiéndonos qué más te gustaría
+                    vivir en Lúmina.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACTIVIDADES -->
+    <section class="sec">
+        <div class="cnt">
+            <h3 class="titulo">Actividades disponibles</h3>
+            <div class="actividades-grid">
+
+                <div class="actividad-card">
+                    <h4>Yoga al amanecer</h4>
+                    <p class="actividad-descripcion">Conecta con la naturaleza mientras el sol sale sobre la montaña.
+                        Incluye colchoneta y guía especializada.</p>
+                    <p class="actividad-precio">Precio: $25</p>
+                    <p class="actividad-encargado">Encargado: Ana Lucía Rodríguez</p>
+                </div>
+
+                <div class="actividad-card">
+                    <h4>Meditación guiada</h4>
+                    <p class="actividad-descripcion">Sesión de 45 minutos para equilibrar tu energía y calmar la mente.
+                    </p>
+                    <p class="actividad-precio">Precio: $20</p>
+                    <p class="actividad-encargado">Encargado: Roberto Vargas</p>
+                </div>
+
+                <div class="actividad-card">
+                    <h4>Senderismo consciente</h4>
+                    <p class="actividad-descripcion">Recorrido guiado por el bosque nuboso con paradas de respiración y
+                        conexión.</p>
+                    <p class="actividad-precio">Precio: $30</p>
+                    <p class="actividad-encargado">Encargado: Carlos Manuel Jiménez</p>
+                </div>
+
+                <div class="actividad-card">
+                    <h4>Taller de aromaterapia</h4>
+                    <p class="actividad-descripcion">Aprende a crear tus propias esencias con plantas nativas. Incluye
+                        materiales.</p>
+                    <p class="actividad-precio">Precio: $35</p>
+                    <p class="actividad-encargado">Encargado: Daniela Fonseca</p>
+                </div>
+
+                <div class="actividad-card">
+                    <h4>Ritual de sonido</h4>
+                    <p class="actividad-descripcion">Experiencia con cuencos tibetanos y campanillas para armonizar tu
+                        cuerpo.</p>
+                    <p class="actividad-precio">Precio: $28</p>
+                    <p class="actividad-encargado">Encargado: Esteban Brenes</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- COMBO URL -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="actividades-panel">
+                <h3>Una pincelada de nuestras actividades</h3>
+                <div class="combo-url-group">
+                    <select id="actividadSelect" class="select-actividad">
+                        <option selected disabled>Selecciona una actividad...</option>
+                    </select>
+                    <button class="btn-url" onclick="irActividad()">Conocer más</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO ENCUESTA -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="encuesta-panel">
+                <h3>Cuéntanos tu opinión</h3>
+                <p class="encuesta-sub">Tus respuestas nos ayudan a mejorar tus experiencias en Lúmina</p>
+
+                <form id="formEncuesta">
+                    <div class="campo-form">
+                        <label for="nombre">Nombre completo *</label>
+                        <input type="text" id="nombre" name="nombre" class="input-encuesta" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" class="input-encuesta" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="actividadSugerida">¿Qué actividad te gustaría que agregáramos? *</label>
+                        <textarea id="actividadSugerida" name="actividadSugerida" class="textarea-encuesta" rows="3"
+                            required></textarea>
+                    </div>
+
+                    <div class="campo-form">
+                        <label>¿Cómo calificas nuestra variedad de actividades? *</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="calificacion" value="Excelente" required> Excelente</label>
+                            <label><input type="radio" name="calificacion" value="Buena"> Buena</label>
+                            <label><input type="radio" name="calificacion" value="Regular"> Regular</label>
+                            <label><input type="radio" name="calificacion" value="Mala"> Mala</label>
+                        </div>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="frecuencia">¿Con qué frecuencia nos visitarías? *</label>
+                        <select id="frecuencia" name="frecuencia" class="select-encuesta" required>
+                            <option selected disabled>Selecciona una opción...</option>
+                            <option value="Primera vez">Primera vez</option>
+                            <option value="1-2 veces al año">1-2 veces al año</option>
+                            <option value="3-5 veces al año">3-5 veces al año</option>
+                            <option value="Mensualmente">Mensualmente</option>
+                            <option value="Semanalmente">Semanalmente</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="mensaje">¿Algo más que quieras compartir?</label>
+                        <textarea id="mensaje" name="mensaje" class="textarea-encuesta" rows="3"></textarea>
+                    </div>
+
+                    <div class="campo-form">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="novedades" value="Sí">
+                            <span>Me gustaría recibir novedades sobre actividades y eventos</span>
+                        </label>
+                    </div>
+
+
+                    <button type="button" class="btn-enviar" onclick="enviarEncuesta()">Enviar encuesta</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- LLAMADO A LA ACCIÓN -->
+    <div class="llamado-accion-actividades">
+        <p>¿Listo para vivir una experiencia única?</p>
+        <a href="contacto.html" class="btn">Contáctanos</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="cnt">
+            <div class="footer-flex">
+                <div>
+                    <p>© 2026 Lúmina Spa</p>
+                    <p>Todos los derechos reservados</p>
+                </div>
+                <div class="social">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                        <i class="bx bxl-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener">
+                        <i class="bx bxl-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/61485095" target="_blank" rel="noopener">
+                        <i class="bx bxl-whatsapp"></i>
+                    </a>
+                </div>
+                <div class="txt-right">
+                    <p>contacto@luminaspa.com</p>
+                    <p>+506 8888-7777</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/actividades.js"></script>
+
+</body>
+
+</html>

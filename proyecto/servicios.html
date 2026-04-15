@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lúmina Spa · Servicios</title>
+    <link rel="icon" href="imagenes/favicon1.png">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="cnt">
+            <div class="flex">
+                <h1 class="logo"> <a href="inicio.html">Lúmina Spa <i class="bx bx-spa"></i></a></h1>
+                <nav class="menu">
+                    <a href="inicio.html">Inicio</a>
+                    <a href="nosotros.html">Nosotros</a>
+                    <a href="servicios.html">Servicios</a>
+                    <a href="ofertas.html">Ofertas</a>
+                    <a href="actividades.html">Actividades</a>
+                    <a href="galeria.html">Galería</a>
+                    <a href="contacto.html">Contacto</a>
+                    <a href="tour.html">Tour 360</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero-servicios">
+        <div>
+            <h1>Nuestros Servicios</h1>
+            <p>Descubre las experiencias que tenemos para ti</p>
+        </div>
+    </section>
+
+    <!-- FILTROS Y SERVICIOS -->
+    <section class="sec">
+        <div class="cnt">
+            <div class="filtros">
+                <div class="fila">
+                    <div class="col-mitad">
+                        <input type="text" id="buscador" class="buscador-input" placeholder="Buscar servicio...">
+                    </div>
+                    <div class="col-mitad">
+                        <select id="categoria" class="select-categoria">
+                            <option value="todos">Todas las categorías</option>
+                            <option value="masajes">Masajes</option>
+                            <option value="faciales">Faciales</option>
+                            <option value="terapias">Terapias Holísticas</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div id="servicios-container" class="servicios-grid">
+            </div>
+        </div>
+    </section>
+
+    <!-- LLAMADO A LA ACCIÓN -->
+    <div class="llamado-accion">
+        <p>¿Listo para tu experiencia Lúmina?</p>
+        <a href="contacto.html" class="btn">Reserva ahora</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="cnt">
+            <div class="footer-flex">
+                <div>
+                    <p>© 2026 Lúmina Spa</p>
+                    <p>Todos los derechos reservados</p>
+                </div>
+                <div class="social">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">
+                        <i class="bx bxl-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener">
+                        <i class="bx bxl-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/61485095" target="_blank" rel="noopener">
+                        <i class="bx bxl-whatsapp"></i>
+                    </a>
+                </div>
+                <div class="txt-right">
+                    <p>contacto@luminaspa.com</p>
+                    <p>+506 8888-7777</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="js/servicios.js"></script>
+
+</body>
+
+</html>
